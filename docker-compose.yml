@@ -1,0 +1,12 @@
+services:
+  planner:
+    build: .
+    image: cnc-maintenance-planner:1.0
+    ports:
+      - "8501:8501"
+    volumes:
+      - planner-workspace:/workspace
+    restart: unless-stopped
+
+volumes:
+  planner-workspace:
